@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="submarine.svg?t=1798171748477" width="100%" max-width="800" alt="Red October" />
+  <img src="submarine.svg?t=1798212221493" width="100%" max-width="800" alt="Red October" />
 </p>
